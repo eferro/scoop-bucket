@@ -1,19 +1,19 @@
 {
-    "version": "1.1.4",
+    "version": "1.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/eferro/uncertain-bc/releases/download/v1.1.4/ubc_1.1.4_windows_amd64.zip",
+            "url": "https://github.com/eferro/uncertain-bc/releases/download/v1.2.0/ubc_1.2.0_windows_amd64.zip",
             "bin": [
                 "ubc.exe"
             ],
-            "hash": "6f8f7d878de04b39fd3974af2530110139e784d63854e34ebceef8cd37be4f52"
+            "hash": "8543e2537ad9312c9ec2cb13092f567dd369a0fb973f10b98f3379ebd1ea964c"
         },
         "arm64": {
-            "url": "https://github.com/eferro/uncertain-bc/releases/download/v1.1.4/ubc_1.1.4_windows_arm64.zip",
+            "url": "https://github.com/eferro/uncertain-bc/releases/download/v1.2.0/ubc_1.2.0_windows_arm64.zip",
             "bin": [
                 "ubc.exe"
             ],
-            "hash": "debca6a3fac4194a845029e40f304916257c33ae1e5bb7dd9a164c51b63048ec"
+            "hash": "4f6f17f9f37ded1b5c9715e4d67d93e525b69413ca35c44e4f9ff34108dc5549"
         }
     },
     "homepage": "https://github.com/eferro/uncertain-bc",
